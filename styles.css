@@ -146,11 +146,6 @@ footer > h2 { margin: 0 0 28px; font: 400 24px var(--display); text-transform: l
 address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap: 36px; align-items: center; font-size: 13px; font-style: normal; }
 .socials { justify-self: end; display: flex; gap: 14px; }
 .socials a { width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; }
-.sponsors { margin-top: 52px; }
-.sponsors h2 { margin: 0 0 24px; font: 400 24px var(--display); text-transform: lowercase; }
-.sponsor-grid { display: grid; grid-template-columns: repeat(6, 1fr); align-items: center; gap: 18px; min-height: 90px; text-align: center; font: 700 17px var(--display); }
-.sponsor-grid img { max-height: 62px; margin: auto; }
-.sponsor-grid .pmk { font-size: 26px; border: 1px solid #fff; border-radius: 50%; padding: 8px 3px; }
 
 @media (min-width: 901px) {
   body { min-width: 901px; background: #161616; }
@@ -243,6 +238,5 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
   .cta p { font-size: 12px; }
   address { grid-template-columns: 1fr; gap: 12px; }
   .socials { justify-self: start; margin-top: 8px; }
-  .sponsor-grid { grid-template-columns: repeat(3, 1fr); min-height: 150px; }
   footer { min-height: 590px; }
 }
