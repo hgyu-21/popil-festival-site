@@ -205,6 +205,21 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
     height: auto;
   }
   .desktop-nav { display: none; }
+  body { min-width: 320px; overflow-x: clip; background: #161316; }
+  body > .header, body > main { display: none; }
+  .desktop-mockup {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .desktop-mockup > img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+  }
+  .desktop-nav { display: none; }
   .header { left: 16px; width: calc(100% - 32px); height: 64px; transform: none; }
   .logo { width: 82px; }
   .menu-toggle { position: relative; z-index: 40; width: 42px; height: 42px; display: grid; align-content: center; gap: 7px; border: 0; background: transparent; }
