@@ -16,7 +16,8 @@ body { margin: 0; min-width: 320px; overflow-x: clip; background: var(--black); 
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
 
-.desktop-mockup, .mockup-nav { display: none; }
+.desktop-mockup { display: none; }
+.desktop-nav { display: none; }
 .header {
   position: absolute; z-index: 30; top: 0; left: 50%;
   width: min(1160px, calc(100% - 48px)); height: 74px;
@@ -148,7 +149,18 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
 .socials a { width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; }
 
 @media (min-width: 901px) {
-  body { min-width: 901px; background: #161616; }
+  body { min-width: 901px; background: #161316; }
+  body > .header, body > main { display: none; }
+  .desktop-mockup { position: relative; width: min(1360px, 100%); margin: 0 auto; display: block; }
+  .desktop-mockup > img { width: 100%; height: auto; }
+  .desktop-nav { position: absolute; z-index: 10; inset: 0; display: block; }
+  .desktop-nav a { position: absolute; top: 28px; height: 34px; display: block; color: transparent; }
+  .desktop-nav a:nth-child(1) { left: 23.1%; width: 10.0%; }
+  .desktop-nav a:nth-child(2) { left: 37.1%; width: 6.0%; }
+  .desktop-nav a:nth-child(3) { left: 47.0%; width: 7.0%; }
+  .desktop-nav a:nth-child(4) { left: 57.5%; width: 5.8%; }
+  .desktop-nav a:nth-child(5) { left: 67.2%; width: 7.0%; }
+  .desktop-nav .desktop-buy { left: 77.2%; width: 12.8%; }
   .header { width: min(1240px, calc(100% - 80px)); height: 108px; }
   .logo { width: 170px; }
   .nav { gap: clamp(20px, 3vw, 46px); font-size: 14px; }

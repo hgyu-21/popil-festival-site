@@ -22,6 +22,14 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
     const target = href ? document.querySelector(href) : null;
     if (!href) return;
     event.preventDefault();
+    if (window.innerWidth >= 901) {
+      const targetY = Number(link.dataset.desktopTarget);
+      if (targetY) {
+        window.scrollTo({ top: targetY, behavior: "smooth" });
+        history.replaceState(null, "", href);
+        return;
+      }
+    }
     if (target) {
       target.scrollIntoView({ behavior: "smooth", block: "start" });
     }
