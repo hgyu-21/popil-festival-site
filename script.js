@@ -45,6 +45,27 @@ document.querySelectorAll(".faq details").forEach((item) => {
     document.querySelectorAll(".faq details").forEach((other) => {
       if (other !== item) other.open = false;
     });
+
+    const mobileNavToggle = document.querySelector(".mobile-nav-toggle");
+    const mobileNavPanel = document.querySelector(".mobile-nav-panel");
+
+    mobileNavToggle?.addEventListener("click", () => {
+      const open = mobileNavToggle.getAttribute("aria-expanded") === "true";
+      mobileNavToggle.setAttribute("aria-expanded", String(!open));
+      mobileNavPanel?.classList.toggle("open", !open);
+    });
+
+    mobileNavPanel?.querySelectorAll("a[href^='#']").forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (!target) return;
+        event.preventEvent?.();
+        event.preventDefault();
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        mobileNavToggle?.setAttribute("aria-expanded", "false");
+        mobileNavPanel.classList.remove("open");
+      });
+    });
   });
 });
 
